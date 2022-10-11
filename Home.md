@@ -14,8 +14,8 @@ On this Wiki you'll find a collection of class notes, references and documentati
 
 Below you'll find documentation for how to use our Artware "framework".
 
-- [creating filters](https://github.com/net-art-uchicago/paintArtware2.0/blob/main/docs/Artware-creating-filters.md)
-- [creating tools](https://github.com/net-art-uchicago/paintArtware2.0/blob/main/docs/Artware-creating-tools.md)
-- [creating functions](https://github.com/net-art-uchicago/paintArtware2.0/blob/main/docs/Artware-creating-functions.md)
-- [creating options](https://github.com/net-art-uchicago/paintArtware2.0/blob/main/docs/Artware-creating-options.md)
+- [creating filters](https://github.com/net-art-uchicago/paintArtware2.1/blob/main/docs/Artware-creating-filters.md)
+- [creating tools](https://github.com/net-art-uchicago/paintArtware2.1/blob/main/docs/Artware-creating-tools.md)
+- [creating functions](https://github.com/net-art-uchicago/paintArtware2.1/blob/main/docs/Artware-creating-functions.md)
+- [creating options](https://github.com/net-art-uchicago/paintArtware2.1/blob/main/docs/Artware-creating-options.md)
 
