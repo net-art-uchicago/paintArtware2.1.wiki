@@ -10,6 +10,7 @@ On this Wiki you'll find a collection of class notes, references and documentati
 - [Setting up your local project](project-setup)
 - [Running a Local Web Server](web-servers)
 - [Working on Tasks](collaborative-workflow)
+- [the "feature branch" workflow](the-"feature-branch"-workflow)
 - [The Myth of Writing Code from "Scratch"](js-libraries)
 
 Below you'll find documentation for how to use our Artware "framework".
